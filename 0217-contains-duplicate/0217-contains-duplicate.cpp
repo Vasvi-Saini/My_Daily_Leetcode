@@ -1,7 +1,7 @@
 class Solution {
 public:
     bool containsDuplicate(vector<int>& nums) {
-        set<int> st;
+        unordered_set<int> st;
         for(auto num: nums){
             if(st.contains(num)){
                 return true;
